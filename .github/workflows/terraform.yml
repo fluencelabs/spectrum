@@ -23,7 +23,7 @@ on:
 
 jobs:
   terraform:
-    runs-on: ubuntu-latest
+    runs-on: fluence-4
 
     defaults:
       run:
